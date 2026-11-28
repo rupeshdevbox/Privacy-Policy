@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentriX Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #e6e9f5; background: #0b0f19; }
+  h1, h2 { color: #25b8f5; }
+  a { color: #67d2ff; }
+  ul { padding-left: 1.25em; }
+  code { background: #131a29; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+</style>
+</head>
+<body>
+<h1>SentriX Privacy Policy</h1>
+<p>Last updated: 28 November 2026</p>
+<p>This privacy policy covers <strong>SentriX</strong> across macOS, iPhone/iPad (including Apple CarPlay), Android TV, Android Auto, and the self-hosted SentriX Core server.</p>
+
+<h2>Summary</h2>
+<p>SentriX is a self-hosted, local-first camera monitoring and Video Management System (VMS). The developer does <strong>not</strong> operate any central SentriX cloud server, does <strong>not</strong> collect, store, sell, or share your camera feeds, recordings, credentials, or personal information, and includes <strong>no</strong> third-party analytics, advertising, or tracking SDKs.</p>
+
+<h2>Video, Audio &amp; NVR Recordings</h2>
+<ul>
+  <li>All live camera video, audio streams, snapshots, and NVR recordings remain strictly between your cameras, your own SentriX Core server (if used), and your personal devices.</li>
+  <li>The developer never has access to your camera feeds, snapshots, or recordings.</li>
+  <li>In Apple CarPlay and Android Auto, SentriX streams audio-only feeds and displays security alerts in compliance with in-vehicle driver-safety rules.</li>
+</ul>
+
+<h2>Local Network Access</h2>
+<p>SentriX requests local network permission solely to discover ONVIF, RTSP, and compatible IP cameras on your Wi-Fi/LAN and to communicate with your self-hosted SentriX Core server. Discovery results stay on your device or your own SentriX Core database and are never transmitted to the developer.</p>
+
+<h2>Credentials &amp; Encryption</h2>
+<ul>
+  <li>On Apple devices (macOS and iOS), server tokens and camera credentials are stored securely in the system <strong>Apple Keychain</strong>.</li>
+  <li>On your self-hosted SentriX Core server, camera passwords and provider sessions are encrypted at rest using <strong>AES-256-GCM</strong> inside your local SQLite database.</li>
+  <li>Passwords and tokens are redacted from diagnostic output and audit logs.</li>
+</ul>
+
+<h2>Optional Third-Party Camera Cloud Providers</h2>
+<p>If you choose to link an optional third-party camera account (such as TP-Link Tapo, Kasa, VIGI, or CP Plus ezyKam+) to access remote cameras, your device or your self-hosted SentriX Core server communicates directly with that provider's official servers using the credentials or QR session you authorize. Those direct connections are governed by the respective camera vendor's privacy policy (for example, <a href="https://www.tp-link.com/privacy/">TP-Link</a> or <a href="https://www.cpplusworld.com/ezykamplus/privacypolicy.html">CP Plus</a>). You may unlink any provider account or switch supported cameras to 100% local LAN ONVIF/RTSP at any time.</p>
+
+<h2>Data Stored on Your Device</h2>
+<p>Your wall layouts, camera groups, wall profiles, stream quality preferences, and connection settings are stored locally on your device and/or synced exclusively to your own SentriX Core server. Uninstalling the app (and removing your local SentriX Core data directory) deletes all stored data.</p>
+
+<h2>Children</h2>
+<p>SentriX does not knowingly collect personal information from anyone, including children.</p>
+
+<h2>Changes</h2>
+<p>If this privacy policy changes, the updated version will be posted on this page with a revised date.</p>
+
+<h2>Contact</h2>
+<p>Questions or privacy requests: email <a href="mailto:rupeshdevbox@gmail.com?subject=SentriX%20Privacy">rupeshdevbox@gmail.com</a> or open an issue at <a href="https://github.com/rupeshdevbox/Privacy-Policy/issues">github.com/rupeshdevbox/Privacy-Policy/issues</a>.</p>
+<p>Need help setting up SentriX? Visit <a href="./support.html">SentriX Support</a>.</p>
+</body>
+</html>
